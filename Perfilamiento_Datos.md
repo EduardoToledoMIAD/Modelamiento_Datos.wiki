@@ -4,7 +4,9 @@
 ###   2.1 Fuente: Vuelos.csv.
 Objetivo: este repositorio registra los vuelos desde una ciudad origen a ciudad destino en las rutas domesticas de Colombia. 
 
-#### 2.1.1. Dimensionalidad:(67599,13)
+#### 2.1.1. Dimensionalidad
+
+(67599,13)
 
 #### 2.1.2. Estructura Vuelos.csv Variables Numericas:
 
