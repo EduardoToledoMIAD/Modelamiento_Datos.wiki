@@ -11,3 +11,5 @@ Estructura:
 | Campo | Tipo de Dato | Descripcion | Minimo | Maximo| Media | Mediana |Desv. Estandar |Conteo Nulos | Histograma  |
 | ---------- | ---------- | ------------- | ------------ |  ------------- |  ------------- | ------------- | ------------- |------------ | ------------ |
 | anho | Integer | Anio del viaje | 2010  | 2013  | 2011.592 | 2012 | 1.116 | 0  | [Histograma](https://github.com/EduardoToledoMIAD/Modelamiento_Datos/blob/main/Perfilamiento_viajes_anho.png) |
+
+| mes | Integer | Mes del viaje | 2010  | 2013  | 2011.592 | 2012 | 1.116 | 0  | [Histograma](https://github.com/EduardoToledoMIAD/Modelamiento_Datos/blob/main/Perfilamiento_viajes_anho.png) |
