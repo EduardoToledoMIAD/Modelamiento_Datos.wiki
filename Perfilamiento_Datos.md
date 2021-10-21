@@ -6,7 +6,7 @@ Objetivo: este repositorio registra los vuelos desde una ciudad origen a ciudad 
 
 Dimensionalidad:(67599,13)
 
-Estructura:
+Estructura Vuelos.csv Variables Numericas:
 
 | Campo | Tipo de Dato | Descripcion | Minimo | Maximo| Media | Mediana |Desv. Estandar |Conteo Nulos | Histograma  |
 | ---------- | ---------- | ------------- | ------------ |  ------------- |  ------------- | ------------- | ------------- |------------ | ------------ |
